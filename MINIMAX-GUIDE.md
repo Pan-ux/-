@@ -61,6 +61,8 @@ bash setup-minimax.sh
 
 ## 六、常见问题
 
-- **状态栏显示「MiniMax 未配置」**：命令面板运行 `MiniMax: 管理 API Key` → `添加 API Key` → 粘贴 Key → 回车。
+- **状态栏出现 ⚠️「MiniMax：未配置」**：来自 `klarkxy.minimax-vscode-copilot`。它的作用是把 MiniMax 模型塞进 Copilot 聊天的模型下拉，而远程代码空间不支持自带密钥（BYOK），所以在代码空间里这个提示消不掉，忽略即可，不影响 Continue 面板和终端。只有在本地机器上用它，才需要命令面板运行 `MiniMax: Set API Key`。
+- **想给 `DenizhanDaklr.minimax-vscode` 补 Key**：命令面板运行 `MiniMax: 管理 API Key` → `添加 API Key` → 先填名称 → 再粘贴 Key → 回车。
+- **`maxv.minimax-use` 要的是 API Key + Group ID**：两个值都在 MiniMax 控制台的 Coding Plan 页面里取，缺一个它就不显示额度。
 - **报 400**：`MiniMax-M4-Highspeed` 只认按量付费 Key，Token Plan 的 Key 用不了；换 `MiniMax-M4` 或 `MiniMax-M3.1-Flash`。
 - **代码空间停机**：空闲 30 分钟自动停，容器里的文件不丢；保留期 30 天。只有「重建」才会清空容器。
